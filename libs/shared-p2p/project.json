@@ -1,0 +1,9 @@
+{
+  "name": "shared-p2p",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/shared-p2p/src",
+  "projectType": "library",
+  "tags": [],
+  "// targets": "to see all targets run: nx show project shared-p2p --web",
+  "targets": {}
+}
